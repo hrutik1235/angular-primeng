@@ -1,0 +1,14 @@
+<div class="chat-container">
+  <textarea [(ngModel)]="userInput" placeholder="Ask me anything..."></textarea>
+  <button (click)="submitQuery()" [disabled]="isLoading">
+    {{ isLoading ? "Processing..." : "Ask" }}
+  </button>
+  <p-button>Submit</p-button>
+
+  @if (response) {
+  <div class="response">
+    <h3>Response:</h3>
+    <p>{{ response }}</p>
+  </div>
+  }
+</div>
